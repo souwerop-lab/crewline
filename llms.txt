@@ -1,0 +1,44 @@
+# Crewline
+
+> Demo project: Crewline, a fictional weekly planner for teams of 5 to 200. Plan the week together, see the load by day and keep docs and hours next to each task.
+
+## About
+
+Fictional weekly planning, docs and time tracking software for teams, built as a portfolio demo.
+
+## Services and prices
+
+- Free plan: For teams up to 5 people: one shared weekly plan, 10 docs and a basic time log. — 0 USD
+- Team plan: Unlimited plans and docs, load by day and person, time tracking and all integrations. — 7 USD
+- Business plan: Everything in Team plus roles and approvals, audit log, single sign-on and a named contact. — 12 USD
+
+## Contact
+
+- Email: hello@crewline.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/crewline/): Crewline: weekly planning for teams, with docs and time tracking
+- [About Crewline: a small team that plans in public](https://souwerop-lab.github.io/crewline/about.html)
+- [Comments v2: threads, resolve and mentions | Crewline changelog](https://souwerop-lab.github.io/crewline/changelog-comments-v2.html)
+- [Changelog: what is new in Crewline](https://souwerop-lab.github.io/crewline/changelog.html)
+- [Compare plans: Crewline Free, Team and Business](https://souwerop-lab.github.io/crewline/compare.html)
+- [Halden Logistics: how they plan the week with Crewline](https://souwerop-lab.github.io/crewline/customer-halden.html)
+- [Northfield Architects: how they plan the week with Crewline](https://souwerop-lab.github.io/crewline/customer-northfield.html)
+- [Customers: teams that plan with Crewline](https://souwerop-lab.github.io/crewline/customers.html)
+- [Book a demo of Crewline](https://souwerop-lab.github.io/crewline/demo.html)
+- [Docs: briefs and decisions next to the task | Crewline](https://souwerop-lab.github.io/crewline/docs.html)
+- [Features: Crewline planner, docs, time and insights](https://souwerop-lab.github.io/crewline/features.html)
+- [Insights: team load over eight weeks | Crewline](https://souwerop-lab.github.io/crewline/insights.html)
+- [Integrations: connect Crewline to chat, calendar and code](https://souwerop-lab.github.io/crewline/integrations.html)
+- [Planner: plan the week by day with live team load | Crewline](https://souwerop-lab.github.io/crewline/planner.html)
+- [Pricing: Crewline plans and seat calculator](https://souwerop-lab.github.io/crewline/pricing.html)
+- [Privacy policy | Crewline](https://souwerop-lab.github.io/crewline/privacy.html)
+- [Terms of service | Crewline](https://souwerop-lab.github.io/crewline/terms.html)
+- [Time: timer and timesheets for teams | Crewline](https://souwerop-lab.github.io/crewline/time.html)
+
+## FAQ
+
+- Can we move over from a spreadsheet? Yes. Import a CSV with title, owner, estimate and day, or paste tasks in. Most teams move a week of work in one sitting.
+- Who can see our plan and docs? Only people you invite. Guests see just the docs you share. Business adds single sign-on, roles and an audit log.
+- What does a guest cost? Nothing. Guests who only read shared docs are free, up to 20 per team.
